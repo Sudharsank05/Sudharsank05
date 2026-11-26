@@ -7,7 +7,7 @@ I'm learning machine learning and deep learning at Xplore IT Corp, and I share m
 ```python
 class Sudh:
     role     = "AI/ML learner + full-stack developer"
-    focus    = ["Machine Learning", "Deep Learning", "NLP", "GenAI"]
+    focus    = ["Machine Learning", "Deep Learning", "NLP", "GenAI", "React", "JavaScript"]
     tools    = ["Python", "Pandas", "scikit-learn", "TensorFlow"]
     currently = "Training CNNs 🧠"
     open_to  = "Entry-level AI/ML & full-stack roles"
