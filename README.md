@@ -1,17 +1,24 @@
 ## Hi there! <picture><source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f47e/512.webp" type="image/webp"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f47e/512.gif" alt="👾" width="32" height="32"></picture>
 
-I'm [Sudharsan K](https://sudharsank.vercel.app/), an aspiring **AI/ML engineer** from Coimbatore, India.
+I'm [Sudharsan K](https://sudharsank.vercel.app/), an **AI developer** from Coimbatore, India. I build RAG chatbots, Telegram bots and Python AI apps.
 
 I'm learning machine learning and deep learning at Xplore IT Corp, and I share my notebooks in [AIML-progress](https://github.com/Sudharsank05/AIML-progress). I also build full-stack web apps, so I can take a model from a notebook to a working product.
 
 ```python
 class Sudh:
-    role     = "AI/ML learner + full-stack developer"
-    focus    = ["Machine Learning", "Deep Learning", "NLP", "GenAI", "React", "JavaScript"]
-    tools    = ["Python", "Pandas", "scikit-learn", "TensorFlow"]
-    currently = "Training CNNs 🧠"
-    open_to  = "Entry-level AI/ML & full-stack roles"
+    role     = "AI developer + full-stack developer"
+    focus    = ["RAG", "GenAI", "AI chatbots", "Machine Learning", "Computer Vision"]
+    tools    = ["Python", "LangChain", "FastAPI", "ChromaDB", "FAISS", "TensorFlow", "React"]
+    currently = "Learning agentic AI 🧠"
+    open_to  = "Freelance AI projects, entry-level AI/ML & full-stack roles"
 ```
+
+### Featured projects
+
+- [**RAG PDF Assistant**](https://github.com/Sudharsank05/rag-pdf-assistant): chat with your PDFs and get answers with page citations
+- [**Telegram Sales Bot**](https://github.com/Sudharsank05/tele-sales-bot): answers product questions from a CSV catalogue
+- [**Speak2GetInfo**](https://github.com/Sudharsank05/speak2getinfo): a voice assistant for documents and web pages
+- [**Live Product Comparison**](https://github.com/Sudharsank05/groq-serpapi-comparator): compares products using live search results, with source links
 
 ### Let's connect!
 
